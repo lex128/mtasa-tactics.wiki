@@ -1,5 +1,5 @@
 ## Введение
-|[![](http://bpb-team.ru/lex128/tactics-wiki/Go-down.png)](http://code.google.com/p/mtasa-tactics/downloads/list?q=label:Latest)[Скачать последнюю версию Tactics 1.2](http://code.google.com/p/mtasa-tactics/downloads/list?q=label:Latest)|
+|[![](http://bpb-team.ru/lex128/tactics-wiki/Go-down.png)](http://code.google.com/p/mtasa-tactics/downloads/list?q=label:Latest)[Скачать Tactics 1.2](http://code.google.com/p/mtasa-tactics/downloads/list?q=label:Latest)|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 * Установка игрового мода
 * Ручная настройка мода
