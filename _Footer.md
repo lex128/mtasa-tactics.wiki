@@ -1,1 +1,0 @@
-![](http://bpb-team.ru/star-tR/tactics_c.PNG)
